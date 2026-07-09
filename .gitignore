@@ -1,0 +1,14 @@
+.vscode/
+.idea/
+
+*.exe
+*.out
+NASP-PROJEKAT.exe
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+/bin/
+/dist/
